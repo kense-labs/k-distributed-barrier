@@ -1,0 +1,8 @@
+{
+  "scope": "分布式 N 方幂等屏障，记录各节点到达位图并去重重复消息，仅在全部参与方到达后放行屏障。",
+  "domain": "参与方数 2..3、已有到达掩码 0..7 与新到达节点 0..3 共 36 组屏障同步。",
+  "mutant": [
+    "    let released = cnt == b.parties;",
+    "    let released = cnt >= (b.parties - 1);"
+  ]
+}
