@@ -1,6 +1,6 @@
 # k-distributed-barrier
 
-K0793 · 分布式屏障 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0793 · 分布式屏障 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 分布式 N 方幂等屏障，记录各节点到达位图并去重重复消息，仅在全部参与方到达后放行屏障。
 
@@ -11,7 +11,7 @@ K0793 · 分布式屏障 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import distributed_barrier;`：
 
 ```sh
-k add kense-labs/k-distributed-barrier --version "^0.1.0"
+k add kense-labs/k-distributed-barrier --version "^0.1.1"
 k lock
 k audit
 ```
