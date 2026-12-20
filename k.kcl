@@ -1,6 +1,6 @@
 package {
     name = "distributed_barrier"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0793 K 分布式屏障 (数据与存储 / 分布式协调)"

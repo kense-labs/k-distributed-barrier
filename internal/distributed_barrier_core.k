@@ -1,4 +1,4 @@
-namespace core;
+namespace distributed_barrier_core;
 
 import std;
 

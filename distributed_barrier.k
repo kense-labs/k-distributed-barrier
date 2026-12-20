@@ -1,7 +1,7 @@
 namespace distributed_barrier;
 
 import std;
-import .internal.core;
+import .internal.distributed_barrier_core;
 
 struct Barrier {
     parties:      i64 = 3,
@@ -28,7 +28,7 @@ fn arrive_once(b: Barrier&, node_id: i64) -> BarrierReply {
     let bit = 1 << node_id;
     let dup = (b.arrived_mask & bit) != 0;
     b.arrived_mask = b.arrived_mask | bit;
-    let cnt = core::count_bits(b.arrived_mask, b.parties);
+    let cnt = distributed_barrier_core::count_bits(b.arrived_mask, b.parties);
     let released = cnt == b.parties;
     return BarrierReply { ok: true, rc: 0, arrived: cnt, released: released, duplicate: dup };
 }
