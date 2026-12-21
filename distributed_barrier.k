@@ -16,12 +16,12 @@ struct BarrierReply {
     duplicate: bool = false,
 }
 
-fn barrier_diagnostic(rc: i64) -> const u8[:] {
+inline fn barrier_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "participant id outside barrier party bounds";
 }
 
-fn arrive_once(b: Barrier&, node_id: i64) -> BarrierReply {
+inline fn arrive_once(b: Barrier&, node_id: i64) -> BarrierReply {
     if b.parties <= 0 || b.parties > 8 || node_id < 0 || node_id >= b.parties {
         return BarrierReply { ok: false, rc: 1, .. };
     }
